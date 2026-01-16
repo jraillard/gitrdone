@@ -166,9 +166,9 @@ Look through the Pull Request tabs : **Conversation, Commits, Checks, Files Chan
 
 > **TLDR :** On GitHub, for security concerns, even an owner isn't allowed to approve its own Pull-Request ; you should add other people to check your work. Therefore when you work alone on a repository, just skip the **Require a pull request before merging** option. You can still keep branch protection and check for status check if you add CI-CD pipelines though (one subject of the [next course](https://github.com/jraillard/parkndeploy)).
 
-So update you're previously created ruleset to remove the mentionned option and after close the pull request. :broom:
+So update you're previously created ruleset to remove the mentionned option before coming back to the the pull request on GitHub. :broom:
 
-On fork then delete **local main branch** and double click on the remote (in order to make them sync as they don't have same commits now). Also delete the `feature/doc` and `origin/feature/doc` branches if you didn't do it while resolving pull-request.
+On fork then, let's clean the repo : double click on the remote main branch (in order to make them sync as they don't have same commits now). Also delete the `feature/doc` and `origin/feature/doc` branches if you didn't do it while resolving pull-request.
 
 ## Forks
 

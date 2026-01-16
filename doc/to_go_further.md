@@ -11,7 +11,7 @@ The following ressources might fit your needs as they cover almost all its conce
 
 &rarr; This course, available on Microsoft Learn, is designed to help you prepare for the AZ-400 certification exam. It contains additionnal contents about how to do version control in a professionnal way.
 
-:book: [Alexandre Civilise git initiation course](agora.c2s-bouygues.com/post/git-1-la-base)
+:book: [Alexandre Civilise git initiation course](https://agora.c2s-bouygues.com/post/git-1-la-base/)
 
 &rarr; This french course aim to get intiated to version control using Git Bash while getting deep into advanced commands.
 
