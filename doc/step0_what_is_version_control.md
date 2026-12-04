@@ -1,6 +1,6 @@
 # Preamble : What is version control ?
 
-This part aim to describe some technical terms to better get into the purpose of this workshop.
+This part aims to describe some technical terms to better get into the purpose of this workshop.
 
 ## Common language breakdown
 
@@ -16,7 +16,7 @@ We can use Git and other alternatives to version documentation or even binary fi
 
 ## Version control objectives
 
-As the name implies, version control allows developpers to do `file versionning` (instead of having multiples different copies of it :dizzy_face:).
+As the name implies, version control allows developers to do `file versioning` (instead of having multiple different copies of it :dizzy_face:).
 
 Non-exhaustive gains list is:  
 - Only one source of truth at a time (e.g. one file)
@@ -33,27 +33,27 @@ There are two major version control types : `centralized` and `distributed`.
 
 ![Centralized version control](../assets/centralized_vc.png)
 
-As the name implies, it consist of having only one repository where every developpers can interact with simultaneously.
+As the name implies, it consists of having only one repository where every developer can interact with simultaneously.
 
-The main issue with this method is that everytime a developper would work with one or many files, he **locks** it so that it avoids conflict with other developpers.
+The main issue with this method is that every time a developer works with one or many files, they **lock** them to avoid conflicts with other developers.
 
-Therefore two developpers cannot work at the same time on a single file : that's really unfortunate in almost all projects. :confused:
+Therefore two developers cannot work at the same time on a single file : that's really unfortunate in almost all projects. :confused:
 
 ### Distributed
 
 ![Distributed version control](../assets/distributed_vc.png)
 
-Distributed method resolve this locking issue by providing : 
+Distributed method resolves this locking issue by providing : 
 - a remote repository 
 - a local copy for each user
 
-Leveraging sync between those repositories, developpers can now work on the same file.
+Leveraging sync between those repositories, developers can now work on the same file.
 
-:bulb: Remember this : **there's no silver bullet in IT dev, everything come with a cost**.
+:bulb: Remember this : **there's no silver bullet in IT dev, everything comes with a cost**.
 
 Distributed version control doesn't deviate from the rule : the main issue is **conflicts management**. :bomb:
 
-Fortunately, several methods exists to make it fluent. :sparkles:
+Fortunately, several methods exist to make it fluent. :sparkles:
 
 ## Git Birth
 
@@ -65,7 +65,7 @@ Git also introduced efficient handling of branching and merging, making parallel
 
 Linus developed Git with simplicity in mind, focusing on a few basic commands (`git merge`, `git blame`, `git log`, `git commit`, and `git pull`) and primarily managing saving directories and files along with basic graph management.
 
-Since these day Git has grown in popularity and became the `version control tool standard`.
+Since then, Git has grown in popularity and become the `version control tool standard`.
 
 ## Time to Peek Inside Git
 
