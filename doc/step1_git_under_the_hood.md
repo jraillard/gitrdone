@@ -32,7 +32,7 @@ We can sum up Git behavior in a few points :
 
 :two: Each **directory is stored as a tree object** listing filenames, type (file or directory)
 
-:three: A **commit object stores edits in each modified files**
+:three: A **commit object stores a snapshot of the repository, not a list of edits** : unchanged files simply reuse their existing blob objects
 
 :four: A **commit object also points to the root tree object** , and therefore the repository content, at a given time. 
 
@@ -75,7 +75,7 @@ Each repository contains a `config file`. It is responsible for storing reposito
 
 :bulb: This means there's a default one, on windows it is stored here : `C:\Users\<YourUserName>\.gitconfig`
 
-There's plenty of [git configs](https://git-scm.com/book/fr/v2/Personnalisation-de-Git-Configuration-de-Git), let's focus on two basic ones : 
+There's plenty of git configs ([EN](https://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration) / [FR](https://git-scm.com/book/fr/v2/Personnalisation-de-Git-Configuration-de-Git)), let's focus on two basic ones : 
 
 - Setting up default user
 
@@ -128,14 +128,14 @@ Therefore inside **.git/refs** directory you'll find :
 .
 ├── refs/
 │   ├── ▶ heads/    <- one file per branch in local repository containing the last commit hash inside
-│   ├── ▶ origin/   <- contains a folder for each remote sources and inside its related /refs folder
+│   ├── ▶ remotes/  <- one folder per remote (origin for instance) containing its branches references
 │   └── ▶ tags/     <- one file per tag in local repository containing the commit hash inside
 └── ...
 ```
 
-:bulb: Path to `./refs/heads/**` and `./refs/origin/**` are also stored in `HEADs files` at **.git root directory** for performance purposes : 
-- `HEAD` 
-- `FETCH_HEAD` / `ORIGIN_HEAD` &rarr; you'll see them appear when we'll talk about [collaborating with git](./step3_collaboration_essentials.md)
+:bulb: Git also keeps a few special refs as files at **.git root directory** : 
+- `HEAD` &rarr; points to the checked out branch (or directly to a commit when in detached HEAD)
+- `FETCH_HEAD` / `ORIG_HEAD` &rarr; respectively the last fetched commits and the previous HEAD position before a risky operation (reset, rebase, merge) ; you'll see them appear when we'll talk about [collaborating with git](./step3_collaboration_essentials.md)
 
 ## Staging areas
 
@@ -172,7 +172,7 @@ flowchart TB
 - Changes cannot be persisted from Working Directory to Repository without being staged
 - Changes persisted in Repository can be directly reset to Working directory
 - Differences can be computed using `git diff` command between two staging areas
-- `--soft`, `--mixed`, `--hard` are options allowed in many git commands and respectively points to Repository, Stage and Working Directory states
+- `--soft`, `--mixed`, `--hard` are `git reset` options that respectively reset only the Repository, also the Stage, and also the Working Directory
 
 ## From theory to practice 
 

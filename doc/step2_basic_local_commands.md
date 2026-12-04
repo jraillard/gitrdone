@@ -14,7 +14,7 @@ You should see something like this :
 
 Notice what I underlined ***detached HEAD***, what the hell is it ? :dizzy_face: 
 
-When you create a repository no changes are in there or even already persisted, so you can't have a HEAD as no commits are created.
+When you create a repository no changes are in there or even already persisted : HEAD points to the **main** branch, but this branch doesn't exist yet as no commits are created. Fork displays this as a detached HEAD, Git calls it an **unborn branch**.
 
 So let's create our first one : 
 - Create a file named `file.txt` in your repository root and write "my file" inside
@@ -45,7 +45,7 @@ Ok then, I'll create the french pancake recipe file in a first commit and add th
 &rarr; That's better but there's another approach : using `branches` :bulb:
 
 > **Git branches** allow us to isolate changes in a commit chain. Few points / rules to know about branches :
-> - a branch is a label of its first commit
+> - a branch is a label pointing to its last commit
 > - branches should be as atomic as possible
 > - a branch is created from another (except the default one)
 > - a branch should be short-lived, or long-lived but **for good reasons**

@@ -192,9 +192,9 @@ Remember what we saw at first hand about **distributed version control** tool ?
 
 Why is it ? Let's see it with a sample : 
 
-- Create a branch **feature1**
+- Create a branch **feature1** from **main**
 - Add the following text at the end of **file.txt** : **The pen is red.**
-- Create another branch **feature2**
+- Checkout **main** again and create another branch **feature2** from it
 - Add the following text at the end of **file.txt** : **The pen is blue.**
 - Push both branches to origin
 - Create a pull-request only from **feature1** to main and merge it
@@ -229,7 +229,7 @@ To solve this conflict you'll have two ways :
 
 :three: Rules :one: and :two: are fair enough no ? :innocent:
 
-So practice it : **rebase** **feature1** on the last main branch commit and push it to origin.
+So practice it : **rebase** **feature2** on the last main branch commit and push it to origin.
 
 &rarr; Here a **conflict** banner should appear on top of Fork GUI, just click on `Resolve` to be redirected to the **Conflict management tab**
 
@@ -237,15 +237,15 @@ So practice it : **rebase** **feature1** on the last main branch commit and push
 
 ![Fork file conflict editor](../assets/fork_file_conflict_editor.png)
 
-Finally push **feature1** to remote ... **Wait what** ?! :neutral_face:
+Finally push **feature2** to remote ... **Wait what** ?! :neutral_face:
 
 ![Fork push rebased branch error](../assets/fork_push_rebasedbranch_error.png)
 
 Did you understand the displayed error ? :confused:
 
-&rarr; What the remote repository is telling us is that you're trying to push **feature1** branch that has now for **parent commit** the **pull-request merge commit** you just resolved whereas on the remote, the parent commit is still the first commit you initially pushed.
+&rarr; What the remote repository is telling us is that you're trying to push **feature2** branch that has now for **parent commit** the commit created on **main** by the **feature1 pull-request** you just resolved whereas on the remote, the parent commit is still the first commit you initially pushed.
 
-> In other words : your **local feature1 reference is different from the origin/feature1 reference**.
+> In other words : your **local feature2 reference is different from the origin/feature2 reference**.
 
 :bulb: That's where `force push` option comes in handy !
 

@@ -11,6 +11,8 @@ The following resources might fit your needs as they cover almost all its concep
 
 &rarr; This course, available on Microsoft Learn, is designed to help you prepare for the AZ-400 certification exam. It contains additional content about how to do version control in a professional way.
 
+> :warning: The AZ-400 exam and the DevOps Engineer Expert certification retire on February 1, 2027. They are replaced by the [Agentic DevOps Engineer Expert](https://learn.microsoft.com/credentials/certifications/exams/az-401/) certification (exam AZ-401), which adds AI-assisted DevOps with GitHub Copilot. The AZ-400 learning content remains a solid DevOps foundation.
+
 :book: [Alexandre Civilise git initiation course](https://agora.c2s-bouygues.com/post/git-1-la-base/)
 
 &rarr; This French course aims to get you initiated to version control using Git Bash while getting deep into advanced commands.
