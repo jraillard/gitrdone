@@ -6,7 +6,7 @@ Learn the fundamentals : what version control is, how Git works (commits, branch
 
 Master Git basics, branching strategies and embrace naming conventions to smoothly transition into DevOps practices.
 
-:bulb: This course favors practicing with a Git GUI over command line. Using a GUI will helps you better visualizes Git concepts and makes it easier for beginners to grasp version control in action.
+:bulb: This course favors practicing with a Git GUI over command line. Using a GUI will help you better visualize Git concepts and makes it easier for beginners to grasp version control in action.
 
 Let’s **Git done right** and get ready for what’s next ! 🚀
 
@@ -17,13 +17,13 @@ Let’s **Git done right** and get ready for what’s next ! 🚀
 - [Git](https://git-scm.com/downloads) (obviously)
 - [Fork](https://git-fork.com/) - The best Git GUI ever made
 - A [GitHub account](https://github.com/login)
-- **[Optionnally]** [Visual Studio Code](https://code.visualstudio.com/download) - for text editing
+- **[Optionally]** [Visual Studio Code](https://code.visualstudio.com/download) - for text editing
 
-## Knowledges
+## Knowledge
 
-Basic IT development knownledges would be appreciated but not mandatory.
+Basic IT development knowledge would be appreciated but not mandatory.
 
-Version control is heart of the computer scienctist's work and therefore could be learned early.
+Version control is at the heart of the computer scientist's work and therefore could be learned early.
 
 # Let's dive-In !
 
@@ -31,7 +31,7 @@ Version control is the barebone of IT development. Start by understanding why it
 
 Jump right into the [first step](./doc/step0_what_is_version_control.md). :rocket:
 
-# Additionnal resources
+# Additional resources
 
 First of all, I hope this initiation helped you understand how to use version control in your day-to-day work.
 

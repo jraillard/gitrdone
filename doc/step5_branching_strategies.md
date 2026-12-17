@@ -6,11 +6,11 @@ This step covers popular strategies like Git Flow, GitHub Flow, and trunk-based 
 
 You’ll learn the pros and cons of each to be able to make your team productive and your codebase stable.
 
-Also we'll discuss about naming conventions, they're optionnal and not widely use / always respected but ensuring consistency and clarity is a key to maintain a healthy repository.
+Also we'll discuss about naming conventions, they're optional and not widely used / always respected but ensuring consistency and clarity is a key to maintain a healthy repository.
 
 ## Workflows
 
-Choose of each strategy is up to the team : **one does not rule the others**. One might also mix them to adapt to the situation &rarr; **there's no silver bullet even there**.
+The choice of strategy is up to the team : **one does not rule the others**. One might also mix them to adapt to the situation &rarr; **there's no silver bullet even there**.
 
 ### Git Flow
 
@@ -86,7 +86,7 @@ To **manage incomplete features without blocking releases**, developers commonly
 
 When ready, the current trunk commit is tagged as a release (e.g. v1.2.0). Hotfixes are typically done by fixing directly on trunk and releasing immediately.
 
-> :bulb: **Note  :** a trunk isn't necessarily the main branch. For instance if you need to support multiple release version at the same time you could consider creating multiples **rel/*** branches (**trunks**) and add tag them. You then just have to report changes to the main branch and later releases branches.
+> :bulb: **Note  :** a trunk isn't necessarily the main branch. For instance if you need to support multiple release versions at the same time you could consider creating multiple **rel/*** branches (**trunks**) and tag them. You then just have to report changes to the main branch and later releases branches.
 
 ```mermaid
 gitGraph
@@ -117,22 +117,22 @@ gitGraph
 
 ## Naming conventions
 
-### Semantic versionning
+### Semantic versioning
 
-[SemVer](https://semver.org/spec/v2.0.0.html) also known as `Semantic versionning` is a popular versionning scheme that is commonly used in IT development.
+[SemVer](https://semver.org/spec/v2.0.0.html) also known as `Semantic versioning` is a popular versioning scheme that is commonly used in IT development.
 
-The pattern consist of the following : `X.Y.Z-<optional-labels>`
+The pattern consists of the following : `X.Y.Z-<optional-labels>`
 - `X` is a **major** number increment. Upgrading it could mean **backward incompatibility or partial**. 
   
   &rarr; Think about Android versions for instance.
 
-- `Y` is a **minor** number increment. This one are for **functionnality updates** and should ensure **backward compatibility**.
+- `Y` is a **minor** number increment. This one is for **functionality updates** and should ensure **backward compatibility**.
 
-    &rarr; Think about video games with seasons functionnality (major update), you can have additionnal features added during its launch (minor updates).
+    &rarr; Think about video games with seasons functionality (major update), you can have additional features added during its launch (minor updates).
 
-- `Z` is a **patch** number increment. It would handle **bugfixes** versionning for a minor update and should ensure **backward compatibility**.
+- `Z` is a **patch** number increment. It would handle **bugfixes** versioning for a minor update and should ensure **backward compatibility**.
 
-- `<optional-labels>` is where SemVer allows **flexibility**. As a guidance it recommands adding : **pre-release+build**
+- `<optional-labels>` is where SemVer allows **flexibility**. As guidance, it recommends adding : **pre-release+build**
   - `pre-release` allows to differentiate a released version from a version that aims to be but still need some tests with a **fixed-label**. For instance we could have `alpha`, `beta`, `rc` (release-candidate), etc. **It depends on your delivery process.**
   - `+build` allows to differentiate multiple version with the same **MAJOR.MINOR.PATCH** version and same **fixed-label** by adding a **unique identifier** from your **solution build** (which could be a GUID or partial for instance)
 
@@ -146,20 +146,20 @@ Commit naming is often completely chaotic. You’ve probably seen it, you’ve p
 
 It is not a problem in small to medium project. It's getting worse on bigger one when you need to travel around repository trying to understand what have been done, why a commit "mysteriously disappeared" and so on.
 
-The one I would recommend you to use is `Conventionnal Commits`.
+The one I would recommend you to use is `Conventional Commits`.
 
 To quote it :
-> ***Conventionnal Commits dovetails with SemVer, by describing the features, fixes, and breaking changes made in commit messages.***
+> ***Conventional Commits dovetails with SemVer, by describing the features, fixes, and breaking changes made in commit messages.***
 
 There's no better explanation than the official one so if you are inclined to change, check out the [doc](https://www.conventionalcommits.org/en/v1.0.0/#specification).
 
-:bulb: The `BREAKING CHANGE` marker might be the must underrated thing in this convention but could literally spare your time if you use it well.
+:bulb: The `BREAKING CHANGE` marker might be the most underrated thing in this convention but could literally spare your time if you use it well.
 
-&rarr; Again developpers are free to use it or not, it's giving guidance but the final goal is to ensure consistency and clarity.
+&rarr; Again developers are free to use it or not, it's giving guidance but the final goal is to ensure consistency and clarity.
 
 ### Branches naming
 
-That totally up to the team there's no "official guidance" in there.
+That's totally up to the team there's no "official guidance" in there.
 
 As a good starting point you could follow those simple rules :
 - branches are **written like file path**
@@ -167,7 +167,7 @@ As a good starting point you could follow those simple rules :
 - feature / fix branches should **specify** whether an **US** (User story), a **ticket coming from whatever tool** or **describe shortly what is fix / added** 
 - branches related to version should specify the version 
   
-  &rarr; Example : hotfix/1.0.1 branches aims to fix the version 1.0.1 of our solution
+  &rarr; Example : hotfix/1.0.1 branch aims to fix the version 1.0.1 of our solution
 
 Those rules in mind, here is a list of valid branch names : 
 - feat/jira-12345
@@ -181,11 +181,11 @@ Those rules in mind, here is a list of valid branch names :
 
 Congratulations you just ended this workshop ! :sparkles:
 
-With these skills, you’re ready to Git done right and confidently move whether into [git additional resources](./to_go_further.md) or [DevOps initiation course](https://github.com/jraillard/parkndeploy). :eyes:
+With these skills, you’re ready to Git done right and confidently move on either to [git additional resources](./to_go_further.md) or [DevOps initiation course](https://github.com/jraillard/parkndeploy). :eyes:
 
-Whatever, I hope you enjoyed this course as much as me to produce it. :metal:
+Whatever, I hope you enjoyed this course as much as I enjoyed producing it. :metal:
 
-Feel free to leave me a comment on my [email adress](mailto:ju.raillard@hotmail.fr) or on my [LinkedIn](https://www.linkedin.com/in/julien-raillard/). :blush:
+Feel free to leave me a comment on my [email address](mailto:ju.raillard@hotmail.fr) or on my [LinkedIn](https://www.linkedin.com/in/julien-raillard/). :blush:
 
 You can also leave a star on this Github Repository to make it more visible. :pray:
 
